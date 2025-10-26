@@ -1,4 +1,4 @@
-# Simple RAG Pipeline
+# Semantic DOCs Search RAG
 
 A simple Retrieval-Augmented Generation (RAG) pipeline built with Python.
 
